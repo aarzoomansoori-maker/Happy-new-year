@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Jaan Anas ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg,#ffe0eb,#fff5f8,#fbd5e5);
+  color: #9b4566;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 480px;
+  width: 92%;
+  margin: 35px auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  background: rgba(255,255,255,.88);
+  padding: 30px 22px;
+  border-radius: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 35px rgba(170,70,110,.12);
+  border: 2px solid white;
+}
+
+.teddy {
+  font-size: 75px;
+  animation: bounce 2s infinite;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 30px;
+  color: #d85c8b;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #d85c8b;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  background: #e879a2;
+  color: white;
+  padding: 13px 23px;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #e879a255;
+  transition: .3s;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+button:hover {
+  background: #d85c8b;
+}
+
+.hidden {
+  display: none;
+}
+
+.letter {
+  text-align: left;
+  animation: appear .8s ease;
+}
+
+.letter p {
+  margin-bottom: 12px;
+}
+
+.center {
+  text-align: center;
+}
+
+.reason {
+  background: #fff0f5;
+  border-radius: 16px;
+  padding: 15px;
+  margin: 12px 0;
+  font-size: 15px;
+  box-shadow: 0 3px 10px #e879a222;
+}
+
+.heart-big {
+  font-size: 65px;
+  cursor: pointer;
+  display: inline-block;
+  transition: .3s;
+}
+
+.heart-big:active {
+  transform: scale(1.3);
+}
+
+.secret {
+  font-size: 17px;
+  color: #d85c8b;
+  font-weight: bold;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.footer {
+  padding: 15px;
+  font-size: 13px;
+  color: #ad6a83;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatUp linear forwards;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- WELCOME SECTION -->
+  <section class="card">
+
+    <div class="teddy">🧸💗</div>
+
+    <h1>Hey Anas! ❤️</h1>
+
+    <p>
+      My Jaan, tumhare liye ek chhoti si surprise hai.
+      🥹💕
+      <br>
+      Ready ho?
+    </p>
+
+    <button onclick="showSection('surprise')">
+      Open Your Surprise 🎁
+    </button>
+
+  </section>
+
+  <!-- SURPRISE SECTION -->
+  <section class="card hidden" id="surprise">
+
+    <div class="teddy">🎀💝</div>
+
+    <h2>Happy New Year 2027!</h2>
+
+    <p>
+      New year ki first wish tumhare naam,
+      because you are someone really special to me. ❤️
+    </p>
+
+    <button onclick="showSection('letter')">
+      Read My Letter 💌
+    </button>
+
+  </section>
+
+  <!-- LOVE LETTER -->
+  <section class="card hidden" id="letter">
+
+    <h2>My Dear Anas ❤️</h2>
+
+    <div class="letter">
+
+      <p>Hey Anas ❤️</p>
+
+      <p>
+        Pata hai, New Year toh har saal aata hai,
+        but meri wish hai ki har aane wala saal
+        tumhare saath ho. ❤️
+      </p>
+
+      <p>
+        Thank you meri life mein hone ke liye,
+        mujhe smile karwane ke liye aur itna
+        special feel karwane ke liye.
+      </p>
+
+      <p>
+        Bas itna chahti hoon ki tum hamesha
+        khush raho, tumhare saare dreams poore hon
+        aur humara bond hamesha aisa hi beautiful rahe.
+      </p>
+
+      <p>
+        I love you so much, My Jaan! 🧸💗
+      </p>
+
+      <p class="center">
+        Here's to another year of us! ❤️✨
+      </p>
+
+    </div>
+
+    <button onclick="showSection('reasons')">
+      One More Thing 🥹
+    </button>
+
+  </section>
+
+  <!-- REASONS -->
+  <section class="card hidden" id="reasons">
+
+    <h2>Why You Are Special ❤️</h2>
+
+    <div class="reason">🥰 Because your smile makes me happy.</div>
+
+    <div class="reason">💕 Because you are important to me.</div>
+
+    <div class="reason">🧸 Because you make ordinary moments special.</div>
+
+    <div class="reason">💗 Because I love having you in my life.</div>
+
+    <p style="margin-top:18px">
+      And honestly, there are so many more reasons! 🥹
+    </p>
+
+    <button onclick="showSection('heart')">
+      Click For A Hug 🤗
+    </button>
+
+  </section>
+
+  <!-- HEART SECTION -->
+  <section class="card hidden" id="heart">
+
+    <h2>A Little Hug For You 🤗</h2>
+
+    <p>Touch the heart, My Jaan! ❤️</p>
+
+    <div class="heart-big" onclick="heartClick()">
+      ❤️
+    </div>
+
+    <p id="hugMessage" class="secret">
+      Waiting for your hug! 🥹
+    </p>
+
+    <button onclick="showSection('secret')">
+      One Last Surprise 🎁
+    </button>
+
+  </section>
+
+  <!-- SECRET MESSAGE -->
+  <section class="card hidden" id="secret">
+
+    <div class="teddy">🧸💕</div>
+
+    <h2>One Last Thing, My Jaan!</h2>
+
+    <p class="secret">
+      No matter how many new years come,
+      I hope we keep choosing each other. ❤️
+      <br><br>
+      You are my favourite person.
+      <br><br>
+      I love you, Anas! 💗
+    </p>
+
+    <div style="font-size:40px;margin-top:20px">
+      💗🧸💗
+    </div>
+
+    <button onclick="celebrate()">
+      Send You Lots Of Love 💋
+    </button>
+
+    <p id="finalMessage" class="secret"></p>
+
+  </section>
+
+  <div class="footer">
+    Made with lots of love, just for you ❤️
+    <br>
+    Happy New Year 2027 🎀
+  </div>
+
+</div>
+
+<script>
+
+// Show different sections
+function showSection(id) {
+
+  const sections = [
+    'surprise',
+    'letter',
+    'reasons',
+    'heart',
+    'secret'
+  ];
+
+  sections.forEach(section => {
+    document.getElementById(section).classList.add('hidden');
+  });
+
+  document.getElementById(id).classList.remove('hidden');
+
+  document.getElementById(id).scrollIntoView({
+    behavior: 'smooth',
+    block: 'center'
+  });
+
+  createHearts(8);
+}
+
+// Floating hearts
+function createHearts(count) {
+
+  for(let i = 0; i < count; i++) {
+
+    let heart = document.createElement('div');
+
+    heart.className = 'floating';
+
+    heart.innerHTML = ['❤️','💕','💗','💖','🩷'][Math.floor(Math.random()*5)];
+
+    heart.style.left = Math.random()*100 + 'vw';
+
+    heart.style.fontSize = (18 + Math.random()*20) + 'px';
+
+    heart.style.animationDuration = (3 + Math.random()*4) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7500);
+  }
+}
+
+// Heart interaction
+function heartClick() {
+
+  document.getElementById('hugMessage').innerHTML =
+    'Sending you the biggest hug and lots of kisses! 🤗💋❤️';
+
+  createHearts(20);
+}
+
+// Final celebration
+function celebrate() {
+
+  document.getElementById('finalMessage').innerHTML =
+    'A million hugs and kisses for you, My Jaan! 🥹❤️💋';
+
+  createHearts(35);
+}
+
+// Occasional floating hearts
+setInterval(() => createHearts(2), 3000);
+
+</script>
+
+</body>
+</html>
